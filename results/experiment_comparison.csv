@@ -1,0 +1,5 @@
+metric,value
+n_time_points_exp,1051
+n_field_points_exp,8
+mae_linearized_LLG_before_heat_GHz,1.3419
+mae_full_LLG_after_heat_GHz,0.2583
